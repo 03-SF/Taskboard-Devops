@@ -23,7 +23,7 @@ pipeline {
     }
 
     environment {
-        DOCKERHUB_USER   = 'your-dockerhub-username'      // change to your Docker Hub username
+        DOCKERHUB_USER   = 'sumrun'      // change to your Docker Hub username
         IMAGE_TAG        = "${BUILD_NUMBER}"
         SERVICES         = 'task-service stats-service web'
         K8S_NAMESPACE    = 'taskboard'
